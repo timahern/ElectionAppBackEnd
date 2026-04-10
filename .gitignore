@@ -1,0 +1,32 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Ruby / Rails
+*.gem
+*.rbc
+/.config
+/coverage/
+/InstalledFiles
+/pkg/
+/spec/reports/
+/spec/examples.txt
+/test/tmp/
+/test/version_tmp/
+/tmp/
+
+# Logs
+log/*
+!/log/.keep
+
+# Storage
+/storage/*
+!/storage/.keep
+
+# Node
+node_modules/
+
+# Database
+/db/*.sqlite3
+/db/*.sqlite3-journal
